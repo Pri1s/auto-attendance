@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iClicker Auto-Join</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>⚡ Auto-Join</h1>
+      <p class="subtitle">iClicker Session Monitor</p>
+    </div>
+
+    <!-- Toggle -->
+    <div class="card">
+      <div class="toggle-row">
+        <span class="label">Auto-Join</span>
+        <label class="switch">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div id="statusBadge" class="status-badge status-watching">
+        Watching for sessions…
+      </div>
+    </div>
+
+    <!-- Settings -->
+    <div class="card">
+      <div class="setting-row">
+        <label for="pollingInterval" class="label">Poll every</label>
+        <div class="input-group">
+          <input type="number" id="pollingInterval" min="5" max="120" value="30">
+          <span class="unit">sec</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- History -->
+    <div class="card">
+      <div class="section-header">
+        <span class="label">Recent Joins</span>
+        <button id="resetBtn" class="btn-small" title="Reset for next session">↻ Reset</button>
+      </div>
+      <div id="historyList" class="history-list">
+        <p class="empty-state">No sessions joined yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
